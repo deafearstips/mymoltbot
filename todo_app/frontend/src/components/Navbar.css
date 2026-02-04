@@ -1,0 +1,14 @@
+/* Already defined in App.css, but we can add specific navbar styles here if needed */
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+}
+
+.navbar-nav button {
+  margin-left: 1rem;
+}
